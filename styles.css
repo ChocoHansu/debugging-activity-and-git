@@ -1,0 +1,46 @@
+/* styles.css */
+body { /* FIX 1: Added missing opening curly brace '{' after body selector */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+    overflow-x: hidden;
+}
+
+header { /* FIX 2: Changed 'heade' to 'header' (typo - missing 'r') */
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+}
+
+main section {
+    margin: 20px;
+} /* FIX 3: Added missing closing curly brace '}' for main section rule */
+
+footer {
+    position: absolute;
+    bottom: 0; /* FIX 4: Added missing semicolon after 'bottom: 0' */
+    right: 0;
+    width: 100vw;
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center; /* FIX 5: Added missing colon ':' in 'text-align: center' */
+}
